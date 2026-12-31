@@ -1,0 +1,37 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+
+# Downloaded Kaggle datasets
+Python/data/
+
+# Database files and backups
+*.bak
+*.mdf
+*.ndf
+*.ldf
+*.bacpac
+
+# Log files
+*.log
+
+# VS Code local settings
+.vscode/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
